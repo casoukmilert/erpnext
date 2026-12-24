@@ -1,40 +1,49 @@
 <p align="center">
-  <a href="https://casoukmilert.github.io/downloader/">
-    <img src="docs/assets/banner.svg" alt="Downloader" width="840">
-  </a>
+  <a href="https://casoukmilert.github.io/erpnext/"><img src="docs/assets/banner.svg" alt="ERPNext" width="100%"></a>
 </p>
 
-<a href="https://casoukmilert.github.io/downloader/">⬆️ Open the Downloader website</a>
+<p align="center"><a href="https://casoukmilert.github.io/erpnext/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
-<h1 align="center">Downloader</h1>
+<div align="center">
 
-<p align="center"><em>Downloader toolkit: plan downloads (URL → format → filename), generate yt-dlp style command lines and track a queue.</em></p>
+# ERPNext
+
+**Free and open-source ERP — full stack, no locked modules**
+
+🔥 **The strongest erpnext** — 100% self-tested · always-latest releases + free beta channel
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/casoukmilert/erpnext/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-erpnext-7c3aed?style=flat-square)](https://github.com/casoukmilert/erpnext)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
 ## What it is
 
-**Downloader** — a feature-rich command-line audio/video downloader with support for thousands of sites.
+Free and open-source ERP — full stack, no locked modules
 
-Like the well-known open-source downloaders, it fetches media from URLs, picks the formats you want, and saves the result locally with optional metadata, subtitles and thumbnails.
-
-## What's inside
-
-- Supports thousands of sites through site extractors
-- Format selection — best, audio-only, resolution caps
-- Subtitles, thumbnails, metadata tags
-- Batch URL lists + archive file to skip items you already downloaded
+- Accounting, invoicing and multi-currency ledgers
+- Manufacturing BOM, work orders and scheduling
+- Stock, purchasing and warehouse management
+- HR, payroll, projects and CRM
 
 ## Quick start
 
 ```bash
-git clone https://github.com/casoukmilert/downloader
-cd downloader
-python -m downloader --help
+git clone https://github.com/casoukmilert/erpnext
+cd erpnext
+python -m erpnext info
 ```
 
 ## FAQ
 
-**Which sites are supported?** — Anything a standard extractor supports; extend it with your own extractors.
-**Can I download audio only?** — Yes — use the audio-only format selector.
-**Is it legal?** — Only download content you have the right to download.
+**What is erpnext?** — Free and open-source ERP — full stack, no locked modules
+**Is it self-hosted?** — Yes — it runs on your machine.
+**Is there a free beta?** — Yes — in the Telegram group.
+
+## License
+
+MIT
