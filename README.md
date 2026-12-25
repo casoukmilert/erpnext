@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://casoukmilert.github.io/erpnext/"><img src="docs/assets/banner.svg" alt="ERPNext" width="100%"></a>
+  <a href="https://casoukmilert.github.io/erpnext/"><img src="https://github.com/casoukmilert/erpnext/raw/main/docs/assets/banner.svg" alt="ERPNext" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://casoukmilert.github.io/erpnext/"><b>⬆ Essential Tutorial Docs</b></a></p>
